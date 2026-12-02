@@ -1,0 +1,15 @@
+experiment_name,scenario_name,n_runs,steps,seed_start,seed_end,seed_rule,script_entrypoint,output_artifact
+robustness_baseline,makerdao_simulation,30,60,42,71,seed_i=42+i,src/experiments/run_robustness.py,simulation-model/robustness_results.json
+mechanism_comparison,makerdao_simulation,20,60,100,119,seed_i=100+i,src/experiments/run_governance_comparison.py,simulation-model/governance_comparison_results.json
+mechanism_comparison,quadratic_voting,20,60,100,119,seed_i=100+i,src/experiments/run_governance_comparison.py,simulation-model/governance_comparison_results.json
+mechanism_comparison,reputation_based,20,60,100,119,seed_i=100+i,src/experiments/run_governance_comparison.py,simulation-model/governance_comparison_results.json
+mechanism_comparison,with_campaigning,20,60,100,119,seed_i=100+i,src/experiments/run_governance_comparison.py,simulation-model/governance_comparison_results.json
+mechanism_comparison,heterogeneous_learning,20,60,100,119,seed_i=100+i,src/experiments/run_governance_comparison.py,simulation-model/governance_comparison_results.json
+power_decomposition,makerdao_simulation,20,60,100,119,seed_i=100+i,src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+power_decomposition,quadratic_voting,20,60,100,119,seed_i=100+i,src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+power_decomposition,reputation_based,20,60,100,119,seed_i=100+i,src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+power_decomposition,with_campaigning,20,60,100,119,seed_i=100+i,src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+power_decomposition,heterogeneous_learning,20,60,100,119,seed_i=100+i,src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+power_decomposition,delegation_capped,20,60,100,119,seed_i=100+i,src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+conversion_rate_sweep,makerdao_simulation,140,60,100,119,seed_i=100+i (x7 r_es values 0.02-0.08),src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json
+conversion_rate_sweep,reputation_based,140,60,100,119,seed_i=100+i (x7 r_es values 0.02-0.08),src/experiments/run_power_decomposition.py,simulation-model/results/power_decomposition_results.json

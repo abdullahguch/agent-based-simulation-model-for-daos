@@ -1,0 +1,37 @@
+parameter_name,symbol,baseline_value,tested_range,unit_or_domain,code_location,provenance_tier,source_or_rationale,fitting_target,acceptance_rule
+agent_count,N,200,fixed,count,src/config.py:ScenarioConfig.agent_count,A,Modeled Maker-like role scale,Population realism,Must match role composition 145/40/15
+holder_count,N_holder,145,fixed,count,simulation-data/sim_agents.csv,A,Role composition assumption,Role stratification,Must preserve holder majority
+delegate_count,N_delegate,40,fixed,count,simulation-data/sim_agents.csv,A,Delegate ecosystem abstraction,Professional delegate stratum,Must preserve active delegate block
+core_unit_count,N_core,15,fixed,count,simulation-data/sim_agents.csv,A,Core-unit governance abstraction,Operational governance layer,Must preserve treasury recipient roles
+horizon,T,60,fixed,cycles,src/experiments/run_robustness.py:A217-221,A,Reported experiment design,Comparability across scenarios,Must equal manuscript horizon
+seed_base_robustness,seed_r,42,42..71,integer,src/experiments/run_robustness.py:A56-63,A,Deterministic multi-seed protocol,Replicable robustness statistics,30 runs with contiguous seeds
+seed_base_comparison,seed_c,100,100..119,integer,src/experiments/run_governance_comparison.py:A70-77,A,Deterministic scenario protocol,Replicable mechanism comparison,20 runs per scenario
+signal_support_threshold,tau_sig_sup,0.40,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Maker-like stage filter,Signal-stage gatekeeping,Must retain plausible signal pass rates
+signal_participation_min,tau_sig_part,0.20,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Maker-like stage filter,Minimum participation gate,No degenerate always-pass behavior
+poll_approval_threshold,tau_poll_app,0.50,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Maker-like poll rule,Poll acceptance realism,High but non-trivial poll success
+poll_quorum_threshold,tau_poll_quorum,0.12,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Maker-like poll rule,Participation gating,No automatic quorum in all runs
+poll_delegate_threshold,tau_poll_del,0.60,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Delegate support requirement,Role-differentiated influence,Delegate support remains consequential
+executive_support_threshold,tau_exec_sup,0.60,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Executive threshold abstraction,Execution reliability discipline,High executive success after filtering
+executive_quorum_threshold,tau_exec_quorum,0.40,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Executive quorum abstraction,Late-stage commitment threshold,No unconditional execution
+executive_delegate_threshold,tau_exec_del,0.50,plusminus5_10pct,ratio[0,1],src/config.py:_default_proposal,A,Delegate role in final stage,Institutional realism,Delegate support affects passage
+treasury_balance_init,T0,1000000,fixed,DAI,src/config.py:_default_treasury,A,Simulation normalization and scaling,Treasury solvency dynamics,No immediate treasury exhaustion
+treasury_replenishment_rate,r_treasury,0.90,plusminus5_10pct,ratio>0,src/config.py:_default_treasury,B,Maker-like replenishment pattern abstraction,Sustained multi-cycle governance,Balance remains positive in baseline
+economic_distribution_alpha,alpha_pareto,1.5,plusminus5_10pct,shape>1,src/config.py:DEFAULT_SCENARIOS,B,Concentrated-holder stylized facts,Initial inequality realism,Baseline economic Gini near reported range
+economic_distribution_scale,s_pareto,0.1,plusminus5_10pct,scale>0,src/config.py:DEFAULT_SCENARIOS,B,Token balance normalization,Reasonable token variance,No extreme outlier domination by construction artifact
+base_learning_rate,lambda0,0.05,plusminus5_10pct,ratio[0,1],src/config.py:_default_learning,C,Latent habitus adaptation speed,Moderate cooperation drift,Avoid one-cycle convergence
+learning_multiplier_holder,m_h,1.0,fixed,relative factor,src/config.py:_default_learning,C,Role heterogeneity assumption,Holder baseline adaptation,Holder learning as reference
+learning_multiplier_delegate,m_d,0.7,fixed,relative factor,src/config.py:_default_learning,C,Professional role stability assumption,Delegate slower adaptation,Delegates less volatile than holders
+learning_multiplier_core,m_c,0.5,fixed,relative factor,src/config.py:_default_learning,C,Operational role stability assumption,Core-unit slower adaptation,Core-unit least volatile
+age_decay,delta_age,0.95,plusminus5_10pct,ratio(0,1],src/config.py:_default_learning,C,Durable habitus interpretation,Long-horizon behavioral damping,Older agents adapt more slowly
+peer_influence_weight,w_peer,0.3,plusminus5_10pct,ratio[0,1],src/config.py:_default_learning,C,Social learning channel strength,Cohesion dynamics realism,Peer effects visible but not dominant
+economic_to_social_rate,r_es,0.05,plusminus5_10pct,ratio[0,1],src/config.py:_default_capital_conversion,C,Capital conversion mechanism,Network-capital accumulation speed,Gradual social-capital growth
+economic_to_social_efficiency,eta_es,0.8,plusminus5_10pct,ratio[0,1],src/config.py:_default_capital_conversion,C,Conversion friction assumption,Plausible conversion loss,No frictionless conversion
+social_to_symbolic_rate,r_sy,0.03,plusminus5_10pct,ratio[0,1],src/config.py:_default_capital_conversion,C,Reputation formation speed,Symbolic-capital accumulation speed,Slow symbolic accumulation
+social_to_symbolic_efficiency,eta_sy,0.9,plusminus5_10pct,ratio[0,1],src/config.py:_default_capital_conversion,C,High but imperfect conversion,Legitimacy accumulation plausibility,Bounded symbolic growth
+campaign_boost,b_campaign,0.15,plusminus5_10pct,participation points,src/config.py:_default_participation,C,Delegate mobilization treatment,Turnout intervention effect,Participation increase exceeds 3pp threshold
+contentious_threshold,tau_cont,0.30,plusminus5_10pct,ratio[0,1],src/config.py:_default_participation,C,Contention-induced turnout theory,Event-level turnout sensitivity,Boost triggers only for extreme support baselines
+contentious_boost,b_cont,0.20,plusminus5_10pct,participation points,src/config.py:_default_participation,C,Collective-action salience assumption,Participation elasticity under contention,Non-zero but bounded turnout shock
+reputation_weight_symbolic,w_sym,0.40,sensitivity_documented,weight[0,1],src/voting_mechanisms.py:57-75,C,Bourdieu-consistent salience of symbolic legitimacy,Non-wealth influence channel,Inequality reduction without reliability collapse
+reputation_weight_cultural,w_cul,0.30,sensitivity_documented,weight[0,1],src/voting_mechanisms.py:57-75,C,Expertise channel in governance relevance,Technical-knowledge influence channel,Improves representational spread
+reputation_weight_social,w_soc,0.20,sensitivity_documented,weight[0,1],src/voting_mechanisms.py:57-75,C,Network-embedded influence channel,Coalitional influence channel,Avoids pure expertise determinism
+reputation_weight_economic,w_eco,0.10,sensitivity_documented,weight[0,1],src/voting_mechanisms.py:57-75,C,Retain residual token relevance,Continuity with token-based governance,No full decoupling from token stake

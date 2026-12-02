@@ -1,0 +1,21 @@
+Saved: /Users/gucabdullah/Desktop/doktora tez işleri/simulation-model/results/power_decomposition_results.json
+makerdao_simulation    t0: pop 0.9982 floor 0.9889 active 0.835 NC 10 | t60: pop 0.9990 active 0.911 (sd 0.000) NC 8.0 max share t0 0.093 t60 0.104
+quadratic_voting       t0: pop 0.9920 floor 0.9889 active 0.282 NC 228 | t60: pop 0.9941 active 0.468 (sd 0.000) NC 131.0 max share t0 0.012 t60 0.019
+reputation_based       t0: pop 0.9899 floor 0.9889 active 0.094 NC 338 | t60: pop 0.9902 active 0.117 (sd 0.000) NC 325.0 max share t0 0.008 t60 0.008
+with_campaigning       t0: pop 0.9982 floor 0.9889 active 0.835 NC 10 | t60: pop 0.9990 active 0.911 (sd 0.000) NC 8.0 max share t0 0.093 t60 0.104
+heterogeneous_learning t0: pop 0.9982 floor 0.9889 active 0.835 NC 10 | t60: pop 0.9990 active 0.911 (sd 0.000) NC 8.0 max share t0 0.093 t60 0.104
+delegation_capped      t0: pop 0.9982 floor 0.9889 active 0.835 NC 10 | t60: pop 0.9990 active 0.910 (sd 0.000) NC 8.0 max share t0 0.093 t60 0.097
+makerdao_simulation    r_es=0.02: pop 0.9988 active 0.894 NC 8.0 econG 0.9950 part 0.704 coop +19.20 exec 1.00 cap 0.02
+makerdao_simulation    r_es=0.03: pop 0.9989 active 0.903 NC 8.0 econG 0.9966 part 0.704 coop +19.21 exec 1.00 cap 0.03
+makerdao_simulation    r_es=0.04: pop 0.9990 active 0.908 NC 8.0 econG 0.9975 part 0.704 coop +19.22 exec 1.00 cap 0.04
+makerdao_simulation    r_es=0.05: pop 0.9990 active 0.911 NC 8.0 econG 0.9979 part 0.704 coop +19.22 exec 1.00 cap 0.05
+makerdao_simulation    r_es=0.06: pop 0.9990 active 0.913 NC 8.0 econG 0.9982 part 0.704 coop +19.22 exec 1.00 cap 0.06
+makerdao_simulation    r_es=0.07: pop 0.9990 active 0.914 NC 8.0 econG 0.9983 part 0.704 coop +19.22 exec 1.00 cap 0.07
+makerdao_simulation    r_es=0.08: pop 0.9990 active 0.914 NC 8.0 econG 0.9984 part 0.704 coop +19.22 exec 1.00 cap 0.07
+reputation_based       r_es=0.02: pop 0.9902 active 0.114 NC 326.0 econG 0.9950 part 0.703 coop +19.15 exec 1.00 cap 0.02
+reputation_based       r_es=0.03: pop 0.9902 active 0.116 NC 325.0 econG 0.9966 part 0.703 coop +19.15 exec 1.00 cap 0.03
+reputation_based       r_es=0.04: pop 0.9902 active 0.116 NC 325.0 econG 0.9975 part 0.703 coop +19.15 exec 1.00 cap 0.04
+reputation_based       r_es=0.05: pop 0.9902 active 0.117 NC 325.0 econG 0.9979 part 0.703 coop +19.15 exec 1.00 cap 0.05
+reputation_based       r_es=0.06: pop 0.9902 active 0.117 NC 325.0 econG 0.9982 part 0.703 coop +19.15 exec 1.00 cap 0.06
+reputation_based       r_es=0.07: pop 0.9902 active 0.117 NC 325.0 econG 0.9983 part 0.703 coop +19.15 exec 1.00 cap 0.07
+reputation_based       r_es=0.08: pop 0.9902 active 0.117 NC 325.0 econG 0.9984 part 0.703 coop +19.15 exec 1.00 cap 0.07

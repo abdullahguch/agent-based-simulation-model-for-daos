@@ -1,0 +1,30 @@
+{
+  "source": "covalenthq token_holders_v2",
+  "token": "MKR",
+  "token_address": "0x9f8F72aA9304c8B593d555F12ef6589Cc3A579A2",
+  "network": "ethereum-mainnet",
+  "snapshots_requested": 1,
+  "snapshots_collected": 1,
+  "snapshots": [
+    {
+      "snapshot_month": "2026-03-01",
+      "timestamp": "2026-03-01T23:59:59Z",
+      "block": 24566043,
+      "holder_count": 71690,
+      "gini": 0.988032,
+      "top_1_share": 0.902634,
+      "top_10_share": 0.987576,
+      "total_mkr": 95544.88903
+    }
+  ],
+  "latest": {
+    "snapshot_month": "2026-03-01",
+    "timestamp": "2026-03-01T23:59:59Z",
+    "block": 24566043,
+    "holder_count": 71690,
+    "gini": 0.988032,
+    "top_1_share": 0.902634,
+    "top_10_share": 0.987576,
+    "total_mkr": 95544.88903
+  }
+}

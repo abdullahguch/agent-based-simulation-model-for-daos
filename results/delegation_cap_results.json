@@ -1,0 +1,50 @@
+{
+  "token_weighted": {
+    "scenario": "token_weighted",
+    "n_seeds": 20,
+    "vp_gini": {
+      "mean": 0.999,
+      "sd": 0.0
+    },
+    "top10_share": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "participation": {
+      "mean": 0.7041,
+      "sd": 0.0029
+    },
+    "exec_success": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "coop_change_pct": {
+      "mean": 9.6662,
+      "sd": 0.1065
+    }
+  },
+  "delegation_capped": {
+    "scenario": "delegation_capped",
+    "n_seeds": 20,
+    "vp_gini": {
+      "mean": 0.999,
+      "sd": 0.0
+    },
+    "top10_share": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "participation": {
+      "mean": 0.7041,
+      "sd": 0.0027
+    },
+    "exec_success": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "coop_change_pct": {
+      "mean": 9.6638,
+      "sd": 0.1054
+    }
+  }
+}

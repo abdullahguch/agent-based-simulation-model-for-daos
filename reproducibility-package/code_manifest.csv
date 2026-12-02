@@ -1,0 +1,15 @@
+component,file_path,role_in_pipeline
+model_core,simulation-model/src/model.py,Main simulation loop and stage execution
+agent_definitions,simulation-model/src/agents.py,Agent state transitions and behavior updates
+governance_rules,simulation-model/src/governance.py,Delegation and governance transfer utilities
+voting_mechanisms,simulation-model/src/voting_mechanisms.py,Token/quadratic/reputation voting power functions
+metrics,simulation-model/src/metrics.py,Inequality and summary metrics
+configuration,simulation-model/src/config.py,Scenario defaults and parameter definitions
+data_loader,simulation-model/src/data_loader.py,Data ingestion and schema mapping
+scheduler,simulation-model/src/scheduler.py,Random activation and update ordering
+robustness_experiment,simulation-model/src/experiments/run_robustness.py,Baseline multi-seed robustness experiment
+mechanism_experiment,simulation-model/src/experiments/run_governance_comparison.py,Comparative governance mechanism experiment
+sensitivity_experiment,simulation-model/src/experiments/run_sensitivity.py,Parameter perturbation sensitivity tests
+power_decomposition_experiment,simulation-model/src/experiments/run_power_decomposition.py,Population vs active-tier voting-power decomposition and conversion-rate sweep (r_es 0.02-0.08)
+unit_tests_metrics,simulation-model/tests/test_metrics.py,Metric verification tests
+unit_tests_components,simulation-model/tests/test_model_components.py,Invariant and component tests

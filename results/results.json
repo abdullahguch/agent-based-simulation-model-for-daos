@@ -1,0 +1,177 @@
+{
+  "makerdao_simulation": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.979301370563805
+    ],
+    "participation_rate": [
+      0.5701058201058201
+    ],
+    "cooperation": [
+      0.5029964224079786,
+      0.5053819261332654
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  },
+  "quadratic_voting": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.9528121159339036
+    ],
+    "participation_rate": [
+      0.5701058201058201
+    ],
+    "cooperation": [
+      0.5029964224079786,
+      0.505250488475439
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  },
+  "reputation_based": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.9515026084117939
+    ],
+    "participation_rate": [
+      0.5701058201058201
+    ],
+    "cooperation": [
+      0.5029964224079786,
+      0.505243990799154
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  },
+  "with_campaigning": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.9705422498775037
+    ],
+    "participation_rate": [
+      0.7222222222222222
+    ],
+    "cooperation": [
+      0.503000149625746,
+      0.5053421912067747
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  },
+  "heterogeneous_learning": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.979301370563805
+    ],
+    "participation_rate": [
+      0.5701058201058201
+    ],
+    "cooperation": [
+      0.5029964224079786,
+      0.5053819261332654
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  },
+  "adaptive_delegation": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.9750546047328218
+    ],
+    "participation_rate": [
+      0.746031746031746
+    ],
+    "cooperation": [
+      0.5029987579678329,
+      0.5053631895300527
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  },
+  "delegation_capped": {
+    "gini": [
+      0.9876835456872457,
+      0.9881305981815471
+    ],
+    "vote_success": [
+      0.979301370563805
+    ],
+    "participation_rate": [
+      0.5701058201058201
+    ],
+    "cooperation": [
+      0.5029964224079786,
+      0.5053819261332654
+    ],
+    "executive_success": [],
+    "delegation_switches": [
+      0.0,
+      0.0
+    ],
+    "top_delegate_share": [
+      0.008721065083267617,
+      0.008721065083267617
+    ]
+  }
+}
